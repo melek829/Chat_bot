@@ -1,5 +1,3 @@
-# This example requires the 'message_content' privileged intent to function.
-
 import asyncio
 
 import discord
@@ -7,7 +5,7 @@ import youtube_dl
 
 from discord.ext import commands
 
-# Suppress noise about console usage from errors
+
 youtube_dl.utils.bug_reports_message = lambda: ''
 
 
